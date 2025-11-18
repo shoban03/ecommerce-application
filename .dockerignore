@@ -1,0 +1,52 @@
+# Gradle build output
+build/
+.gradle/
+gradle-app.setting
+
+# IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.bak
+*~
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Documentation
+README.md
+ARCHITECTURE.md
+*.md
+
+# Test reports
+reports/
+
+# Logs
+*.log
+logs/
+
+# Application specific
+application-local.yml
+application-dev.yml
+
+# Docker files (don't copy these into the image)
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+Jenkinsfile
