@@ -1,0 +1,70 @@
+# Gradle / build
+/.gradle/
+build/
+out/
+
+# IntelliJ IDEA
+/.idea/
+*.iml
+*.iws
+.idea_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Java artifacts
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# Logs, temp and reports
+logs/
+*.log
+*.log.*
+/build/reports/
+/test-results/
+/coverage/
+jacoco.exec
+
+# Spring / configuration secrets
+.env
+*.env
+application-*.local.properties
+application-*.local.yml
+credentials.properties
+secrets.*
+*.jks
+*.keystore
+*.pem
+*.p12
+
+# Database files
+*.db
+*.sqlite
+*.h2.db
+*.mv.db
+
+# IDEs / editors
+.vscode/
+*.code-workspace
+
+# Tooling / wrappers / caches
+.gradle/
+.gradle-cache/
+.gradle-wrapper/
+!gradle/wrapper/gradle-wrapper.properties
+
+# Docker / containers
+docker-compose.override.yml
+*.container
+
+# Misc
+*.class
+*.tmp
+*.swp
+*.swo
+*.iml
